@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|c:\\users\\smedina\\desktop\\prueba tecnica\\frontvehiculos\\frontvehiculos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|solutionrelative:frontvehiculos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|c:\\users\\smedina\\desktop\\prueba tecnica\\frontvehiculos\\frontvehiculos\\views\\vehiculo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|solutionrelative:frontvehiculos\\views\\vehiculo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|c:\\users\\smedina\\desktop\\prueba tecnica\\frontvehiculos\\frontvehiculos\\controllers\\vehiculocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|solutionrelative:frontvehiculos\\controllers\\vehiculocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|c:\\users\\smedina\\desktop\\prueba tecnica\\frontvehiculos\\frontvehiculos\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|solutionrelative:frontvehiculos\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|c:\\users\\smedina\\desktop\\prueba tecnica\\frontvehiculos\\frontvehiculos\\views\\vehiculo\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|solutionrelative:frontvehiculos\\views\\vehiculo\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|c:\\users\\smedina\\desktop\\prueba tecnica\\frontvehiculos\\frontvehiculos\\views\\vehiculo\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|solutionrelative:frontvehiculos\\views\\vehiculo\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|c:\\users\\smedina\\desktop\\prueba tecnica\\frontvehiculos\\frontvehiculos\\views\\auth\\registro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|solutionrelative:frontvehiculos\\views\\auth\\registro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|c:\\users\\smedina\\desktop\\prueba tecnica\\frontvehiculos\\frontvehiculos\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|solutionrelative:frontvehiculos\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|c:\\users\\smedina\\desktop\\prueba tecnica\\frontvehiculos\\frontvehiculos\\services\\vehiculoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|solutionrelative:frontvehiculos\\services\\vehiculoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|c:\\users\\smedina\\desktop\\prueba tecnica\\frontvehiculos\\frontvehiculos\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|solutionrelative:frontvehiculos\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|c:\\users\\smedina\\desktop\\prueba tecnica\\frontvehiculos\\frontvehiculos\\models\\registromodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|solutionrelative:frontvehiculos\\models\\registromodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|c:\\users\\smedina\\desktop\\prueba tecnica\\frontvehiculos\\frontvehiculos\\models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|solutionrelative:frontvehiculos\\models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|c:\\users\\smedina\\desktop\\prueba tecnica\\frontvehiculos\\frontvehiculos\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|solutionrelative:frontvehiculos\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|c:\\users\\smedina\\desktop\\prueba tecnica\\frontvehiculos\\frontvehiculos\\models\\estadomanteni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|solutionrelative:frontvehiculos\\models\\estadomanteni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|c:\\users\\smedina\\desktop\\prueba tecnica\\frontvehiculos\\frontvehiculos\\models\\estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|solutionrelative:frontvehiculos\\models\\estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|c:\\users\\smedina\\desktop\\prueba tecnica\\frontvehiculos\\frontvehiculos\\models\\vehiculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37955EFF-62ED-41DB-8CCE-EE1E58F67F43}|FrontVehiculos\\FrontVehiculos.csproj|solutionrelative:frontvehiculos\\models\\vehiculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Program.cs",
+              "RelativeDocumentMoniker": "FrontVehiculos\\Program.cs",
+              "ToolTip": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Program.cs",
+              "RelativeToolTip": "FrontVehiculos\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T22:25:13.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Views\\Vehiculo\\Index.cshtml",
+              "RelativeDocumentMoniker": "FrontVehiculos\\Views\\Vehiculo\\Index.cshtml",
+              "ToolTip": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Views\\Vehiculo\\Index.cshtml",
+              "RelativeToolTip": "FrontVehiculos\\Views\\Vehiculo\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-27T22:21:42.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Views\\Vehiculo\\Editar.cshtml",
+              "RelativeDocumentMoniker": "FrontVehiculos\\Views\\Vehiculo\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Views\\Vehiculo\\Editar.cshtml",
+              "RelativeToolTip": "FrontVehiculos\\Views\\Vehiculo\\Editar.cshtml",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAQwGEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-27T22:17:46.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Views\\Vehiculo\\Crear.cshtml",
+              "RelativeDocumentMoniker": "FrontVehiculos\\Views\\Vehiculo\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Views\\Vehiculo\\Crear.cshtml",
+              "RelativeToolTip": "FrontVehiculos\\Views\\Vehiculo\\Crear.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAQwFAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-27T22:13:03.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Registro.cshtml",
+              "DocumentMoniker": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Views\\Auth\\Registro.cshtml",
+              "RelativeDocumentMoniker": "FrontVehiculos\\Views\\Auth\\Registro.cshtml",
+              "ToolTip": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Views\\Auth\\Registro.cshtml",
+              "RelativeToolTip": "FrontVehiculos\\Views\\Auth\\Registro.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-27T22:12:01.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "FrontVehiculos\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "FrontVehiculos\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-27T22:10:06.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VehiculoService.cs",
+              "DocumentMoniker": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Services\\VehiculoService.cs",
+              "RelativeDocumentMoniker": "FrontVehiculos\\Services\\VehiculoService.cs",
+              "ToolTip": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Services\\VehiculoService.cs",
+              "RelativeToolTip": "FrontVehiculos\\Services\\VehiculoService.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAcwEkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T22:01:56.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VehiculoController.cs",
+              "DocumentMoniker": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Controllers\\VehiculoController.cs",
+              "RelativeDocumentMoniker": "FrontVehiculos\\Controllers\\VehiculoController.cs",
+              "ToolTip": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Controllers\\VehiculoController.cs",
+              "RelativeToolTip": "FrontVehiculos\\Controllers\\VehiculoController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwBAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T22:00:16.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "FrontVehiculos\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "FrontVehiculos\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T21:59:12.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "FrontVehiculos\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Services\\AuthService.cs",
+              "RelativeToolTip": "FrontVehiculos\\Services\\AuthService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowA0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T21:57:50.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EstadoManteni.cs",
+              "DocumentMoniker": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Models\\EstadoManteni.cs",
+              "RelativeDocumentMoniker": "FrontVehiculos\\Models\\EstadoManteni.cs",
+              "ToolTip": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Models\\EstadoManteni.cs",
+              "RelativeToolTip": "FrontVehiculos\\Models\\EstadoManteni.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T21:56:29.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Estado.cs",
+              "DocumentMoniker": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Models\\Estado.cs",
+              "RelativeDocumentMoniker": "FrontVehiculos\\Models\\Estado.cs",
+              "ToolTip": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Models\\Estado.cs",
+              "RelativeToolTip": "FrontVehiculos\\Models\\Estado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T21:55:23.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Vehiculos.cs",
+              "DocumentMoniker": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Models\\Vehiculos.cs",
+              "RelativeDocumentMoniker": "FrontVehiculos\\Models\\Vehiculos.cs",
+              "ToolTip": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Models\\Vehiculos.cs",
+              "RelativeToolTip": "FrontVehiculos\\Models\\Vehiculos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T21:54:55.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegistroModel.cs",
+              "DocumentMoniker": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Models\\RegistroModel.cs",
+              "RelativeDocumentMoniker": "FrontVehiculos\\Models\\RegistroModel.cs",
+              "ToolTip": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Models\\RegistroModel.cs",
+              "RelativeToolTip": "FrontVehiculos\\Models\\RegistroModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T21:52:05.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Models\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "FrontVehiculos\\Models\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Models\\LoginResponse.cs",
+              "RelativeToolTip": "FrontVehiculos\\Models\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T21:51:45.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "FrontVehiculos\\Models\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\Models\\LoginModel.cs",
+              "RelativeToolTip": "FrontVehiculos\\Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T21:51:35.285Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

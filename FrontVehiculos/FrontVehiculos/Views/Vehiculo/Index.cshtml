@@ -1,0 +1,85 @@
+﻿@model List<FrontVehiculos.Models.Vehiculos>
+
+@{
+    ViewData["Title"] = "Vehiculos";
+}
+
+<div class="container mt-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+
+        <h2>Lista de Vehiculos</h2>
+
+        <div>
+            <a asp-controller="Vehiculos"
+               asp-action="Crear"
+               class="btn btn-primary">
+                Agregar Vehiculos
+            </a>
+
+            <a asp-controller="Auth"
+               asp-action="Logout"
+               class="btn btn-danger">
+                Cerrar sesión
+            </a>
+        </div>
+
+    </div>
+
+    <table class="table table-striped table-bordered">
+
+        <thead>
+            <tr>
+                <th>Marca</th>
+                <th>Modelo</th>
+                <th>Categoria</th>
+                <th>Precio por Dia</th>
+                <th>Estado</th>
+                <th>Kilometraje</th>
+                <th>Año de Fabricacion</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            @foreach (var vehiculos in Model)
+            {
+                <tr>
+                    <td>@vehiculos.Marca</td>
+                    <td>@vehiculos.Modelo</td>
+                    <td>@vehiculos.CategoriaId</td>
+                    <td>$@vehiculos.PrecioDia</td>
+                    <td>@vehiculos.Estado</td>
+                    <td>@vehiculos.Kilometraje</td>
+                    <td>@vehiculos.FabricacionAño</td>
+
+                    <td>
+                        <a asp-controller="Vehiculos"
+                           asp-action="Editar"
+                           asp-route-id="@vehiculos.Id"
+                           class="btn btn-warning btn-sm">
+                            Editar
+                        </a>
+
+                        <form asp-controller="Vehiculos"
+                              asp-action="Eliminar"
+                              asp-route-id="@vehiculos.Id"
+                              method="post"
+                              style="display:inline">
+
+                            <button type="submit"
+                                    class="btn btn-danger btn-sm">
+                                Eliminar
+                            </button>
+
+                        </form>
+                    </td>
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+</div>
+

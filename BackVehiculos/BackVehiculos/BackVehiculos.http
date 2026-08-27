@@ -1,0 +1,6 @@
+@BackVehiculos_HostAddress = http://localhost:5187
+
+GET {{BackVehiculos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

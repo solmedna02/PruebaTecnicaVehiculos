@@ -1,0 +1,119 @@
+﻿@model FrontVehiculos.Models.Vehiculos
+
+@{
+    ViewData["Title"] = "Editar Vehiculos";
+}
+
+<div class="container mt-4">
+
+    <h2>Editar Vehiculos</h2>
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-danger">
+            @ViewBag.Error
+        </div>
+    }
+
+    <form asp-controller="Vehiculos"
+          asp-action="Actualizar"
+          method="post">
+
+        <input type="hidden"
+               asp-for="Id" />
+
+        <div class="mb-3">
+            <label asp-for="Marca"
+                   class="form-label">
+                Marca
+            </label>
+
+            <input asp-for="Marca"
+                   class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="CategoriaId"
+                   class="form-label">
+                Categoría
+            </label>
+
+            <input asp-for="CategoriaId"
+                   class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Modelo"
+                   class="form-label">
+                Modelo
+            </label>
+
+            <input asp-for="Modelo"
+                   type="number"
+                   min="0"
+                   class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="PrecioDia"
+                   class="form-label">
+                Precio por Dia
+            </label>
+
+            <input asp-for="PrecioDia"
+                   type="number"
+                   step="0.01"
+                   min="0"
+                   class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="FabricacionAño"
+                   class="form-label">
+                Año de Fabricacion
+            </label>
+
+            <input asp-for="FabricacionAño"
+                   type="number"
+                   min="0"
+                   class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Estado"
+                   class="form-label">
+                Estado
+            </label>
+
+            <input asp-for="Estado"
+                   type="number"
+                   min="0"
+                   class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Kilometraje"
+                   class="form-label">
+                Kilometraje
+            </label>
+
+            <input asp-for="Kilometraje"
+                   type="number"
+                   min="0"
+                   class="form-control" />
+        </div>
+
+        <button type="submit"
+                class="btn btn-primary">
+            Actualizar
+        </button>
+
+        <a asp-action="Index"
+           class="btn btn-secondary">
+            Cancelar
+        </a>
+
+    </form>
+
+</div>
+
