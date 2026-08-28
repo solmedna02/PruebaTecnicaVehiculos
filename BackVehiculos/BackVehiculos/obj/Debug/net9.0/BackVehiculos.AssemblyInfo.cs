@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BackVehiculos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+620cc60e49d7bc9ea6b985c381bc174154ec90cb")]
 [assembly: System.Reflection.AssemblyProductAttribute("BackVehiculos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BackVehiculos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

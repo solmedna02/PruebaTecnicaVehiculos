@@ -125,9 +125,9 @@ namespace BackVehiculos.Services
         {
             var query = @"
                 UPDATE Vehiculos
-                SET Activo = 0
+                SET ElimEstado = 0
                 WHERE Id = @Id
-                AND Activo = 1
+                AND ElimEstado = 1
 
             ";
 
@@ -182,7 +182,7 @@ namespace BackVehiculos.Services
             var query = @"
                 SELECT *
                 FROM Vehiculos
-                WHERE Activo = 1
+                WHERE ElimEstado = 1
             ";
 
             using var connection = _repoContext.CreateConnection();
@@ -198,7 +198,7 @@ namespace BackVehiculos.Services
                 SELECT *
                 FROM Vehiculos
                 WHERE Id = @Id
-                AND Activo = 1
+                AND ElimEstado = 1
             ";
 
             using var connection = _repoContext.CreateConnection();

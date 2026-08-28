@@ -4,17 +4,17 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
-
+builder.Services.AddSession();
 builder.Services.AddHttpClient<AuthService>(client =>
 {
     client.BaseAddress =
-        new Uri("https://localhost:7211/");
+        new Uri("https://localhost:7063/");
 });
 
 builder.Services.AddHttpClient<VehiculoService>(client =>
 {
     client.BaseAddress =
-        new Uri("https://localhost:7211/");
+        new Uri("https://localhost:7063/");
 });
 
 var app = builder.Build();
@@ -30,6 +30,7 @@ if (!app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 app.UseRouting();
+app.UseSession();
 
 app.UseAuthorization();
 
@@ -37,7 +38,7 @@ app.MapStaticAssets();
 
 app.MapControllerRoute(
     name: "default",
-    pattern: "{controller=Home}/{action=Index}/{id?}")
+    pattern: "{controller=Vehiculo}/{action=Index}/{id?}")
     .WithStaticAssets();
 
 

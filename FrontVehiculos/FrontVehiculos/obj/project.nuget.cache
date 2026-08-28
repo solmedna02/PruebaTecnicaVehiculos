@@ -1,13 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "GgCZgmCX21M=",
+  "dgSpecHash": "RRODj5uzPNA=",
   "success": true,
-  "projectFilePath": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\FrontVehiculos.csproj",
-  "expectedPackageFiles": [
-    "C:\\Users\\smedina\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.16\\microsoft.windowsdesktop.app.ref.9.0.16.nupkg.sha512",
-    "C:\\Users\\smedina\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.16\\microsoft.netcore.app.ref.9.0.16.nupkg.sha512",
-    "C:\\Users\\smedina\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.16\\microsoft.aspnetcore.app.ref.9.0.16.nupkg.sha512",
-    "C:\\Users\\smedina\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\9.0.16\\microsoft.netcore.app.host.win-x64.9.0.16.nupkg.sha512"
-  ],
+  "projectFilePath": "C:\\Users\\Sol\\OneDrive\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\FrontVehiculos.csproj",
+  "expectedPackageFiles": [],
   "logs": []
 }

@@ -40,7 +40,7 @@ namespace FrontVehiculos.Controllers
 
             return RedirectToAction(
                 "Index",
-                "Producto"
+                "Vehiculo"
             );
         }
 

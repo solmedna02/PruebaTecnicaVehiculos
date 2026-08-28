@@ -12,49 +12,49 @@ build_property.EntryPointFilePath =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = FrontVehiculos
 build_property.RootNamespace = FrontVehiculos
-build_property.ProjectDir = C:\Users\smedina\Desktop\Prueba Tecnica\FrontVehiculos\FrontVehiculos\
+build_property.ProjectDir = C:\Users\Sol\OneDrive\Desktop\Prueba Tecnica\FrontVehiculos\FrontVehiculos\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 9.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\smedina\Desktop\Prueba Tecnica\FrontVehiculos\FrontVehiculos
+build_property.MSBuildProjectDirectory = C:\Users\Sol\OneDrive\Desktop\Prueba Tecnica\FrontVehiculos\FrontVehiculos
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 9.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/smedina/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/Auth/Login.cshtml]
+[C:/Users/Sol/OneDrive/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/Auth/Login.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXV0aFxMb2dpbi5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/smedina/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/Auth/Registro.cshtml]
+[C:/Users/Sol/OneDrive/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/Auth/Registro.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXV0aFxSZWdpc3Ryby5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/smedina/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/Sol/OneDrive/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/smedina/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/Vehiculo/Crear.cshtml]
+[C:/Users/Sol/OneDrive/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/Vehiculo/Crear.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmVoaWN1bG9cQ3JlYXIuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/smedina/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/Vehiculo/Editar.cshtml]
+[C:/Users/Sol/OneDrive/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/Vehiculo/Editar.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmVoaWN1bG9cRWRpdGFyLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/smedina/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/Vehiculo/Index.cshtml]
+[C:/Users/Sol/OneDrive/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/Vehiculo/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmVoaWN1bG9cSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/smedina/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/_ViewImports.cshtml]
+[C:/Users/Sol/OneDrive/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/smedina/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/_ViewStart.cshtml]
+[C:/Users/Sol/OneDrive/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/smedina/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/Shared/_Layout.cshtml]
+[C:/Users/Sol/OneDrive/Desktop/Prueba Tecnica/FrontVehiculos/FrontVehiculos/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-14gthtv2mp

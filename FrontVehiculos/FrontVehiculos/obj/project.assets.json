@@ -8,23 +8,23 @@
     "net9.0": []
   },
   "packageFolders": {
-    "C:\\Users\\smedina\\.nuget\\packages\\": {},
+    "C:\\Users\\Sol\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\FrontVehiculos.csproj",
+      "projectUniqueName": "C:\\Users\\Sol\\OneDrive\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\FrontVehiculos.csproj",
       "projectName": "FrontVehiculos",
-      "projectPath": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\FrontVehiculos.csproj",
-      "packagesPath": "C:\\Users\\smedina\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\smedina\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\obj\\",
+      "projectPath": "C:\\Users\\Sol\\OneDrive\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\FrontVehiculos.csproj",
+      "packagesPath": "C:\\Users\\Sol\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Sol\\OneDrive\\Desktop\\Prueba Tecnica\\FrontVehiculos\\FrontVehiculos\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\smedina\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Sol\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -52,7 +52,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "10.0.300"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net9.0": {
@@ -69,24 +69,6 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
-        "downloadDependencies": [
-          {
-            "name": "Microsoft.AspNetCore.App.Ref",
-            "version": "[9.0.16, 9.0.16]"
-          },
-          {
-            "name": "Microsoft.NETCore.App.Host.win-x64",
-            "version": "[9.0.16, 9.0.16]"
-          },
-          {
-            "name": "Microsoft.NETCore.App.Ref",
-            "version": "[9.0.16, 9.0.16]"
-          },
-          {
-            "name": "Microsoft.WindowsDesktop.App.Ref",
-            "version": "[9.0.16, 9.0.16]"
-          }
-        ],
         "frameworkReferences": {
           "Microsoft.AspNetCore.App": {
             "privateAssets": "none"
@@ -95,7 +77,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

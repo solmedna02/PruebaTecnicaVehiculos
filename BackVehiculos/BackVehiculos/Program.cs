@@ -84,4 +84,6 @@ app.UseAuthorization();
 
 app.MapControllers();
 
+await DataInitializer.SeedDataAsync(app.Services);
+
 app.Run();
