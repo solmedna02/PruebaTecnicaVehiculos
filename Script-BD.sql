@@ -36,7 +36,11 @@ CREATE TABLE Vehiculos
 
     EstadoManteni INT NOT NULL,
 
-    CategoriaId INT NOT NULL
+    CategoriaId INT NOT NULL,
+    
+    CONSTRAINT FK_Vehiculos_Categorias
+        FOREIGN KEY (CategoriaId)
+        REFERENCES Categorias(Id)
 );
 
 INSERT INTO Categorias (Nombre)
